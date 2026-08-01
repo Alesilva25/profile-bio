@@ -4,7 +4,7 @@
 **`Análise e Desenvolvimento De Sistemas`** **`São Paulo, SP - Brasil`** **`28 anos`**
 
 <div>
-Estagiário em Desenvolvimento na Vivo com experiência em automação de processos, pipelines de dados, APIs REST e análise de dados utilizando Python. Possuo conhecimentos em SQL, Power BI, Power Automate e metodologias ágeis, buscando oportunidades para atuar como Desenvolvedor Python.
+Sou estagiário em Desenvolvimento na Vivo com experiência em automação de processos, pipelines de dados, APIs REST e análise de dados utilizando Python. Possuo conhecimentos em SQL, Power BI, Power Automate e metodologias ágeis, buscando oportunidades para atuar como Desenvolvedor Python.
 
 Além disso, tenho Inglês Avançado e possuo conhecimento básico em Japonês.
 </div>
