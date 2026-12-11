@@ -29,7 +29,7 @@ Busco oportunidades nas áreas de **Engenharia de Dados, Análise de Dados e Des
     <img alt="Pandas" height="30" width="40" src="Assets/pandas-icon.svg"/>
     <img alt="LangChain" height="30" width="40" src="Assets/Langchain.svg"/>
     <img alt="Claude" height="30" width="40" src="Assets/claude-icon.svg"/>
-    <img alt="OpenAI" height="30" width="40" src="Assets/openai-icon.svg"/>
+    <img alt="OpenAI" height="30" width="40" src="Assets/openai-light.svg"/>
     <img alt="Power Automate" height="30" width="40" src="Assets/microsoft-power-automate.svg"/>
     <img alt="Power BI" height="30" width="40" src="Assets/Microsoft-Power-Bi.svg"/>
     <img alt="Excel" height="30" width="40" src="Assets/microsoft-excel.svg"/>
