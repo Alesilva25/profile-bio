@@ -4,32 +4,40 @@
 **`Análise e Desenvolvimento De Sistemas`** **`São Paulo, SP - Brasil`** **`28 anos`**
 
 <div>
-Fui estagiário em Desenvolvimento na Vivo com experiência em automação de processos, pipelines de dados, APIs REST e análise de dados utilizando Python. Conhecimentos em SQL, Pandas, Power BI, Power Automate e metodologias ágeis (Scrum e Kanban).
+Graduado em Análise e Desenvolvimento de Sistemas pela FIAP, com 1 ano e 3 meses de experiência na Vivo (Telefônica Brasil), atuando com desenvolvimento Python, automação de processos, pipelines de dados e análise de dados.
 
-Busco oportunidades para atuar como Desenvolvedor Python.
+Tenho experiência no consumo de automações com Python e Pandas, integração e cruzamento de bases de dados com aplicação de regras de negócio, desenvolvimento de APIs REST com FastAPI e criação de soluções de automação com Inteligência Artificial, Copilot e Power Automate.
+
+Também possuo conhecimentos em SQL (MySQL e SQL Server), Power BI, Excel, Git/GitLab, Jenkins e documentação técnica com MkDocs.
+
+Meu foco é desenvolver soluções que utilizem dados e automação para otimizar processos, reduzir atividades manuais e transformar informações em resultados.
+
+Busco oportunidades nas áreas de **Engenharia de Dados, Análise de Dados e Desenvolvimento Python**, com foco em automação e soluções orientadas a dados.
 </div>
 
 ##
 
 ### 🤖 Ferramentas e Linguagens
 <div style="display: inline_block">
-    <img alt="Python" height="30" width="40" src="https://cdn.simpleicons.org/python"/>
-    <img alt="JavaScript" height="30" width="40" src="https://cdn.simpleicons.org/javascript"/>
-    <img alt="MySQL" height="30" width="40" src="https://cdn.simpleicons.org/mysql"/>
-    <img alt="SQL Server" height="30" width="40" src=""/>
-    <img alt="MongoDB" height="30" width="40" src="https://cdn.simpleicons.org/mongodb"/>
-    <img alt="FastAPI" height="30" width="40" src="https://cdn.simpleicons.org/fastapi"/>
-    <img alt="Pandas" height="30" width="40" src=""/>
-    <img alt="LangChain" height="30" width="40" src=""/>
-    <img alt="OpenAI" height="30" width="40" src=""/>
-    <img alt="Power Automate" height="30" width="40" src=""/>
-    <img alt="Power BI" height="30" width="40" src=""/>
-    <img alt="Excel" height="30" width="40" src=""/>
-    <img alt="Docker" height="30" width="40" src=""/>
-    <img alt="Jenkins" height="30" width="40" src=""/>
-    <img alt="GitHub Actions" height="30" width="40" src=""/>
-    <img alt="AWS" height="30" width="40" src=""/>
-    <img alt="Git" height="30" width="40" src=""/>
+    <img alt="Python" height="30" width="40" src="Assets/python.svg"/>
+    <img alt="JavaScript" height="30" width="40" src="Assets/javascript.svg"/>
+    <img alt="MySQL" height="30" width="40" src="Assets/mysql.svg"/>
+    <img alt="SQL Server" height="30" width="40" src="Assets/microsoft-sql-server.svg"/>
+    <img alt="MongoDB" height="30" width="40" src="Assets/mongodb-icon.svg"/>
+    <img alt="FastAPI" height="30" width="40" src="Assets/fastapi-icon.svg"/>
+    <img alt="Swagger" height="30" width="40" src="Assets/swagger.svg"/>
+    <img alt="Pandas" height="30" width="40" src="Assets/pandas-icon.svg"/>
+    <img alt="LangChain" height="30" width="40" src="Assets/Langchain.svg"/>
+    <img alt="Claude" height="30" width="40" src="Assets/claude-icon.svg"/>
+    <img alt="OpenAI" height="30" width="40" src="Assets/openai-icon.svg"/>
+    <img alt="Power Automate" height="30" width="40" src="Assets/microsoft-power-automate.svg"/>
+    <img alt="Power BI" height="30" width="40" src="Assets/Microsoft-Power-Bi.svg"/>
+    <img alt="Excel" height="30" width="40" src="Assets/microsoft-excel.svg"/>
+    <img alt="Docker" height="30" width="40" src="Assets/docker-icon.svg"/>
+    <img alt="Jenkins" height="30" width="40" src="Assets/jenkins.svg"/>
+    <img alt="GitHub Actions" height="30" width="40" src="Assets/github-actions.svg"/>
+    <img alt="AWS" height="30" width="40" src="Assets/aws.svg"/>
+    <img alt="Git" height="30" width="40" src="Assets/git-icon.svg"/>
 </div>
 
 ### 📧 Contato
