@@ -20,7 +20,7 @@ Busco oportunidades nas áreas de **Engenharia de Dados, Análise de Dados e Des
 ### 🤖 Ferramentas e Linguagens
 <div style="display: inline_block">
     <img alt="Python" height="30" width="40" src="Assets/python.svg"/>
-    <img alt="JavaScript" height="30" width="40" src="Assets/javascript.svg"/>
+    <img alt="Java" height="30" width="40" src="Assets/java.svg"/>
     <img alt="MySQL" height="30" width="40" src="Assets/mysql.svg"/>
     <img alt="SQL Server" height="30" width="40" src="Assets/microsoft-sql-server.svg"/>
     <img alt="MongoDB" height="30" width="40" src="Assets/mongodb-icon.svg"/>
@@ -36,7 +36,7 @@ Busco oportunidades nas áreas de **Engenharia de Dados, Análise de Dados e Des
     <img alt="Docker" height="30" width="40" src="Assets/docker-icon.svg"/>
     <img alt="Jenkins" height="30" width="40" src="Assets/jenkins.svg"/>
     <img alt="GitHub Actions" height="30" width="40" src="Assets/github-actions.svg"/>
-    <img alt="AWS" height="30" width="40" src="Assets/aws.svg"/>
+    <img alt="AWS" height="30" width="40" src="Assets/aws-light.svg"/>
     <img alt="Git" height="30" width="40" src="Assets/git-icon.svg"/>
 </div>
 
