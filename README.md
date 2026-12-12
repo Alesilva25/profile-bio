@@ -6,7 +6,7 @@
 <div>
 Graduado em Análise e Desenvolvimento de Sistemas pela FIAP, com 1 ano e 3 meses de experiência na Vivo, atuando com desenvolvimento Python, automação de processos, pipelines de dados e análise de dados.
 
-Tenho experiência no consumo de automações com Python e Pandas, integração e cruzamento de bases de dados com aplicação de regras de negócio, desenvolvimento de APIs REST com FastAPI e criação de soluções de automação com Inteligência Artificial, Copilot e Power Automate.
+Tenho experiência na criação de automações com Python e Pandas, integração e cruzamento de bases de dados com aplicação de regras de negócio, desenvolvimento de APIs REST com FastAPI e criação de soluções de automação com Inteligência Artificial, Copilot e Power Automate.
 
 Também possuo conhecimentos em SQL (MySQL e SQL Server), Power BI, Excel, Git/GitLab, Jenkins e documentação técnica com MkDocs.
 
